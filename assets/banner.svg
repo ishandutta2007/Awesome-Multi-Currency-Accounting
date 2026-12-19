@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f778ba"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <!-- Animated flowing lines -->
+    <linearGradient id="flowGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f778ba;stop-opacity:0.3"/>
+    </linearGradient>
+    
+    <linearGradient id="flowGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3fb950;stop-opacity:0.2"/>
+      <stop offset="50%" style="stop-color:#d29922;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#f85149;stop-opacity:0.2"/>
+    </linearGradient>
+    
+    <!-- Currency symbol gradient -->
+    <radialGradient id="currencyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Animation keyframes -->
+    <style>
+      @keyframes flow1 {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      @keyframes flow2 {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; transform: scale(1); }
+        50% { opacity: 0.6; transform: scale(1.1); }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .flow-line-1 { animation: flow1 20s linear infinite; }
+      .flow-line-2 { animation: flow2 25s linear infinite reverse; }
+      .currency-symbol { animation: float 3s ease-in-out infinite; }
+      .pulse-ring { animation: pulse 4s ease-in-out infinite; }
+      .rotating-coin { animation: rotate 8s linear infinite; transform-origin: center; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Animated flowing background lines (behind text) -->
+  <g opacity="0.4">
+    <path class="flow-line-1" d="M -200,50 Q 300,20 600,50 Q 900,80 1200,50 Q 1500,20 1600,50" fill="none" stroke="url(#flowGradient1)" stroke-width="2"/>
+    <path class="flow-line-1" d="M -200,150 Q 300,180 600,150 Q 900,120 1200,150 Q 1500,180 1600,150" fill="none" stroke="url(#flowGradient1)" stroke-width="1.5"/>
+    <path class="flow-line-2" d="M -200,250 Q 300,220 600,250 Q 900,280 1200,250 Q 1500,220 1600,250" fill="none" stroke="url(#flowGradient2)" stroke-width="2"/>
+    <path class="flow-line-2" d="M -200,100 Q 300,130 600,100 Q 900,70 1200,100 Q 1500,130 1600,100" fill="none" stroke="url(#flowGradient2)" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Floating currency symbols (background decorative) -->
+  <g opacity="0.15" font-size="60" font-family="Georgia, serif">
+    <text x="100" y="80" class="currency-symbol" style="animation-delay: 0s;">$</text>
+    <text x="250" y="220" class="currency-symbol" style="animation-delay: 0.5s;">€</text>
+    <text x="450" y="60" class="currency-symbol" style="animation-delay: 1s;">£</text>
+    <text x="600" y="240" class="currency-symbol" style="animation-delay: 1.5s;">¥</text>
+    <text x="800" y="80" class="currency-symbol" style="animation-delay: 2s;">₹</text>
+    <text x="950" y="220" class="currency-symbol" style="animation-delay: 2.5s;">₩</text>
+    <text x="1100" y="60" class="currency-symbol" style="animation-delay: 3s;">₿</text>
+  </g>
+  
+  <!-- Animated particles/connections -->
+  <g opacity="0.2">
+    <circle class="pulse-ring" cx="200" cy="100" r="30" fill="url(#currencyGlow)"/>
+    <circle class="pulse-ring" cx="1000" cy="200" r="40" fill="url(#currencyGlow)" style="animation-delay: 2s;"/>
+    <circle class="pulse-ring" cx="600" cy="50" r="25" fill="url(#currencyGlow)" style="animation-delay: 1s;"/>
+  </g>
+  
+  <!-- Rotating coin icons -->
+  <g opacity="0.1" font-size="40">
+    <text x="150" y="150" class="rotating-coin">🪙</text>
+    <text x="1050" y="150" class="rotating-coin" style="animation-delay: 4s;">🪙</text>
+  </g>
+  
+  <!-- Main content foreground (z-index via order) -->
+  <!-- Title -->
+  <text x="600" y="120" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+    Awesome Multi-Currency Accounting
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="175" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)">
+    Curated SaaS &amp; Open-Source • Double-Entry Ledgers • FX Revaluation • Global Bookkeeping
+  </text>
+  
+  <!-- Badge row -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
+    <!-- Awesome badge -->
+    <g transform="translate(380, 210)">
+      <rect x="0" y="0" width="100" height="24" rx="12" fill="#6e40c9"/>
+      <text x="50" y="16" text-anchor="middle" fill="white">★ Awesome</text>
+    </g>
+    <!-- Open Source badge -->
+    <g transform="translate(500, 210)">
+      <rect x="0" y="0" width="130" height="24" rx="12" fill="#238636"/>
+      <text x="65" y="16" text-anchor="middle" fill="white">Open Source</text>
+    </g>
+    <!-- Multi-Currency badge -->
+    <g transform="translate(650, 210)">
+      <rect x="0" y="0" width="140" height="24" rx="12" fill="#0969da"/>
+      <text x="70" y="16" text-anchor="middle" fill="white">Multi-Currency</text>
+    </g>
+    <!-- IFRS/GAAP badge -->
+    <g transform="translate(810, 210)">
+      <rect x="0" y="0" width="120" height="24" rx="12" fill="#d29922"/>
+      <text x="60" y="16" text-anchor="middle" fill="white">IFRS/GAAP</text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="400" y1="255" x2="800" y2="255" stroke="url(#titleGradient)" stroke-width="2" opacity="0.5"/>
+  
+</svg>
