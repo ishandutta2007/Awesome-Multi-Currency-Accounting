@@ -42,9 +42,9 @@ The **global multi-currency accounting software market** is estimated at **$15�
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by ⭐ stars (descending). Badges link to each repo's stargazers page.*
+*Sorted by ⭐ GitHub_Stars (descending). Badges link to each repo's stargazers page.*
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Odoo Community Edition](https://github.com/odoo/odoo)** | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars"/></a> | Modular open-source ERP & accounting with auto multi-currency rates, unrealized gains/losses, multi-currency bank reconciliation |
 | **[ERPNext](https://github.com/frappe/erpnext)** | <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="Stars"/></a> | Comprehensive ERP & accounting: multi-currency COA, exchange rate revaluation journals, multi-currency invoicing |
